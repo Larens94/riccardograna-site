@@ -1,0 +1,76 @@
+/* Version 3: depth and motion */
+
+/* hero layers */
+.blobs i{position:absolute;border-radius:50%;pointer-events:none}
+.blobs i:nth-child(1){width:340px;height:340px;left:-120px;top:8%;background:radial-gradient(circle,#f3c3b080,transparent 68%)}
+.blobs i:nth-child(2){width:120px;height:120px;left:47%;top:11%;border:1px solid #d58f7699}
+.blobs i:nth-child(3){width:46px;height:46px;left:42%;bottom:12%;background:var(--salmon);opacity:.45}
+.hero2__grid{position:relative}
+.motion .arch--main img{scale:1.2}
+
+/* window that opens */
+.portal{position:relative;background:#fff}
+.portal__pin{position:relative;height:80vh;overflow:hidden;display:grid;place-items:center}
+.portal__window{position:absolute;inset:0}
+.portal__window img{width:100%;height:100%;object-fit:cover}
+.portal__window::after{content:"";position:absolute;inset:0;background:#2a16127a}
+.portal__words{position:relative;text-align:center;color:#fff;padding:0 24px;font:600 clamp(44px,7vw,104px)/1.05 var(--serif);text-shadow:0 2px 30px #0006}
+.portal__words span,.portal__words em{display:block}
+.portal__words em{font-weight:500;color:#ffd9c9}
+.motion .portal{height:250vh}
+.motion .portal__pin{position:sticky;top:0;height:100vh}
+.motion .portal__window{--o:calc(1 - var(--open,0));clip-path:inset(calc(var(--o)*20%) calc(var(--o)*var(--side,36%)) calc(var(--o)*8%) round calc(var(--o)*50vw) calc(var(--o)*50vw) calc(var(--o)*8px) calc(var(--o)*8px))}
+.motion .portal__window img{scale:calc(1.3 - var(--open,0)*.25)}
+.motion .portal__words{opacity:var(--say,0);translate:0 calc((1 - var(--say,0))*60px)}
+
+/* the drifting watermark must not widen the page */
+.split__panel{overflow:hidden}
+
+/* ribbons of words */
+.ribbon{overflow:hidden;padding:56px 0 20px}
+.ribbon__row{display:flex;align-items:center;gap:36px;width:max-content;white-space:nowrap;font:italic 500 clamp(44px,7vw,100px)/1.25 var(--serif);color:var(--navy);margin-left:-600px}
+.ribbon__row+.ribbon__row{color:transparent;-webkit-text-stroke:1px var(--btn);margin-left:-900px}
+.ribbon b{width:14px;height:14px;border-radius:50%;background:var(--salmon);flex:none}
+
+/* drifting photos */
+.px{overflow:hidden;min-height:0}
+.px img{width:100%;height:100%;object-fit:cover}
+.motion .px img{scale:1.2}
+.about__photo .px{position:relative}
+.mosaic .px img{min-height:0}
+.mosaic__big{grid-row:span 2}
+@media (max-width:980px){.mosaic__big{grid-column:1/-1;grid-row:auto}}
+
+/* headings rise word by word */
+.motion .hw{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+.motion .hw>span{display:inline-block;translate:0 110%;transition:translate .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*70ms)}
+.motion .is-in .hw>span{translate:0 0}
+
+/* staggered arrivals */
+.motion .fee:nth-child(2),.motion .steps li:nth-child(2){transition-delay:.15s}
+.motion .fee:nth-child(3),.motion .steps li:nth-child(3){transition-delay:.3s}
+.motion .checks li,.motion .rows li{opacity:0;translate:-26px 0;transition:opacity .6s,translate .6s}
+.motion .is-in li{opacity:1;translate:0 0}
+.motion .is-in li:nth-child(2){transition-delay:.12s}
+.motion .is-in li:nth-child(3){transition-delay:.24s}
+.motion .is-in li:nth-child(4){transition-delay:.36s}
+.motion .journey li{opacity:0;translate:0 34px;transition:opacity .7s,translate .7s}
+.motion .journey li.is-on{opacity:1;translate:0 0}
+
+/* hover life */
+.motion .fee{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:opacity .8s,translate .8s,box-shadow .3s,transform .2s}
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--navy);translate:0 101%;transition:translate .35s}
+.btn:hover{background:var(--btn);border-color:var(--navy)}
+.btn:hover::before{translate:0 0}
+.btn--light:hover{background:#fff}
+.btn--ghost:hover{background:transparent}
+.motion .award__icon{animation:sway 6s ease-in-out infinite}
+@keyframes sway{50%{rotate:8deg;translate:0 -6px}}
+
+@media (max-width:620px){
+  .blobs i:nth-child(2),.blobs i:nth-child(3){display:none}
+  .motion .portal{height:200vh}
+  .portal__window{--side:16%}
+  .ribbon{padding-top:34px}
+}
