@@ -10,11 +10,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=11">
-<link rel="stylesheet" href="v2.css?v=11">
-<link rel="stylesheet" href="v3.css?v=11">
-<link rel="stylesheet" href="pages.css?v=11">
-<link rel="stylesheet" href="upgrade.css?v=11">
+<link rel="stylesheet" href="styles.css?v=13">
+<link rel="stylesheet" href="v2.css?v=13">
+<link rel="stylesheet" href="v3.css?v=13">
+<link rel="stylesheet" href="pages.css?v=13">
+<link rel="stylesheet" href="upgrade.css?v=13">
 </head>
 <body>
 <a class="skip" href="#contenuto">Vai al contenuto</a>
@@ -50,21 +50,33 @@
 <main id="contenuto">
 <span id="top"></span>
 
-<!-- HERO -->
-<section class="hero2">
-  <div class="blobs" aria-hidden="true"><i data-hero="0.45" data-mouse="26"></i><i data-hero="-0.2" data-mouse="-18"></i><i data-hero="0.7" data-mouse="40"></i></div>
-  <div class="wrap hero2__grid">
-    <div class="hero2__text" data-hero="0.18">
-      <h1 class="kicker">Riccardo Granà · Psicologo a Palermo</h1>
-      <p class="display2"><span class="line"><span>Uno spazio</span></span><span class="line"><span>per <em>ritrovarsi.</em></span></span></p>
-      <svg class="thread thread--hero" viewBox="0 0 520 90" aria-hidden="true"><path pathLength="1" d="M6 52C40 8 92 14 82 46S22 78 44 44s96-40 104-6-52 52-58 22 52-52 92-30 6 52-18 34 14-44 62-30 46 28 92 20 70-22 116-20 52 8 90 4"/></svg>
-      <p class="hero2__lead">A volte il primo passo è trovare un luogo in cui sentirsi ascoltati. Con le proprie domande, le proprie fragilità e ciò che ancora non ha un nome.</p>
-      <div class="actions"><a class="btn" href="contatti.html">Prenota un colloquio</a><a class="link" href="#respiro">Prima, un respiro</a></div>
+<!-- HERO · le foto demo-*.jpg sono segnaposto da Unsplash, da sostituire con le foto vere dello studio -->
+<section class="hero" aria-roledescription="carosello" aria-label="In primo piano">
+  <div class="slide is-active" role="group" aria-roledescription="diapositiva" aria-label="1 di 3">
+    <div class="slide__bg" style="--img:url('assets/demo-terapeuta.jpg')"></div>
+    <div class="slide__body">
+      <h1 class="eyebrow">Riccardo Granà · Psicologo a Palermo</h1>
+      <p class="display">Uno spazio per ritrovarsi</p>
+      <p class="lead">A volte il primo passo è trovare un luogo in cui sentirsi ascoltati. Con le proprie domande, le proprie fragilità e ciò che ancora non ha un nome.</p>
+      <a class="btn" href="contatti.html">Prenota un colloquio</a>
     </div>
-    <div class="hero2__art">
-      <div class="arch arch--main" data-mouse="8"><img src="assets/studio-perla.jpg" alt="Luce naturale e poltrone nello studio di Palermo" fetchpriority="high" data-hero="0.12"></div>
-      <div class="arch arch--small" data-hero="-0.16" data-mouse="24"><img src="assets/studio-ametista.jpg" alt=""></div>
-      <p class="note" data-hero="-0.3" data-mouse="-16"><em>Il tempo di essere ascoltati.</em><span>Via Emilia 65 · Palermo</span></p>
+  </div>
+  <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="2 di 3">
+    <div class="slide__bg" style="--img:url('assets/demo-coppia.jpg')"></div>
+    <div class="slide__body">
+      <p class="eyebrow">Consulenza e sostegno di coppia</p>
+      <p class="display">Per la coppia</p>
+      <p class="lead">A volte si cerca di essere capiti e si finisce per sentirsi più lontani.</p>
+      <a class="btn" href="coppia.html">Scopri il percorso</a>
+    </div>
+  </div>
+  <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="3 di 3">
+    <div class="slide__bg" style="--img:url('assets/demo-famiglia.jpg')"></div>
+    <div class="slide__body">
+      <p class="eyebrow">Consulenza familiare</p>
+      <p class="display">Per la famiglia</p>
+      <p class="lead">Lasciare spazio a ogni voce.</p>
+      <a class="btn" href="famiglia.html">Scopri il percorso</a>
     </div>
   </div>
 </section>
@@ -327,9 +339,9 @@
   <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
   <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="9" r="6.5"/><circle cx="12" cy="9" r="3.5"/><path d="m8 14-2 8 6-3 6 3-2-8"/></symbol>
 </svg>
-<script src="script.js?v=11"></script>
-<script src="v2.js?v=11"></script>
-<script src="v3.js?v=11"></script>
-<script src="upgrade.js?v=11"></script>
+<script src="script.js?v=13"></script>
+<script src="v2.js?v=13"></script>
+<script src="v3.js?v=13"></script>
+<script src="upgrade.js?v=13"></script>
 </body>
 </html>

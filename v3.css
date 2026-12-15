@@ -1,6 +1,7 @@
 /* Version 3: depth and motion */
 
 /* hero layers */
+.blobs{display:none}
 .blobs i{position:absolute;border-radius:50%;pointer-events:none}
 .blobs i:nth-child(1){width:340px;height:340px;left:-120px;top:8%;background:radial-gradient(circle,#f3c3b080,transparent 68%)}
 .blobs i:nth-child(2){width:120px;height:120px;left:47%;top:11%;border:1px solid #d58f7699}
@@ -13,13 +14,13 @@
 .portal__pin{position:relative;height:80vh;overflow:hidden;display:grid;place-items:center}
 .portal__window{position:absolute;inset:0}
 .portal__window img{width:100%;height:100%;object-fit:cover}
-.portal__window::after{content:"";position:absolute;inset:0;background:#2a16127a}
+.portal__window::after{content:"";position:absolute;inset:0;background:#12101c7a}
 .portal__words{position:relative;text-align:center;color:#fff;padding:0 24px;font:600 clamp(44px,7vw,104px)/1.05 var(--serif);text-shadow:0 2px 30px #0006}
 .portal__words span,.portal__words em{display:block}
-.portal__words em{font-weight:500;color:#ffd9c9}
+.portal__words em{font-weight:500;color:var(--salmon)}
 .motion .portal{height:250vh}
 .motion .portal__pin{position:sticky;top:0;height:100vh}
-.motion .portal__window{--o:calc(1 - var(--open,0));clip-path:inset(calc(var(--o)*20%) calc(var(--o)*var(--side,36%)) calc(var(--o)*8%) round calc(var(--o)*50vw) calc(var(--o)*50vw) calc(var(--o)*8px) calc(var(--o)*8px))}
+.motion .portal__window{--o:calc(1 - var(--open,0));clip-path:inset(calc(var(--o)*20%) calc(var(--o)*var(--side,36%)) calc(var(--o)*8%))}
 .motion .portal__window img{scale:calc(1.3 - var(--open,0)*.25)}
 .motion .portal__words{opacity:var(--say,0);translate:0 calc((1 - var(--say,0))*60px)}
 
