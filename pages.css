@@ -220,3 +220,6 @@ p,li{text-wrap:pretty}
 /* full-height numbers everywhere (the serif defaults to old-style figures) */
 *{font-feature-settings:"lnum" 1 !important}
 .hero2 .blobs i:nth-child(3),.phero .blobs i:nth-child(3){display:none}
+
+/* studio intro inside the rooms block on Contatti */
+.rooms__intro{max-width:640px;margin-top:14px}
